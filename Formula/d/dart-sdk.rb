@@ -1,8 +1,8 @@
 class DartSdk < Formula
   desc "Dart Language SDK, including the VM, dart2js, core libraries, and more"
   homepage "https://dart.dev"
-  url "https://github.com/dart-lang/sdk/archive/refs/tags/3.12.2.tar.gz"
-  sha256 "e84861c0a725990b6efbec1ec3be7cbf38352983871f8e74c3d42bc259a0a0d8"
+  url "https://github.com/dart-lang/sdk/archive/refs/tags/3.13.0.tar.gz"
+  sha256 "89a06c61c4fd29dccae6ba48e86141dc94b867cb1c0ec021175dddc0720a0747"
   license "BSD-3-Clause"
   compatibility_version 2
 
